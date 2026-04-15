@@ -1,0 +1,31 @@
+C:\csharp\ice cream\ice cream\bin\Debug\icecream.mdf
+C:\csharp\ice cream\ice cream\bin\Debug\icecream_log.ldf
+C:\csharp\ice cream\ice cream\bin\Debug\ice cream.exe.config
+C:\csharp\ice cream\ice cream\bin\Debug\ice cream.exe
+C:\csharp\ice cream\ice cream\bin\Debug\ice cream.pdb
+C:\csharp\ice cream\ice cream\obj\Debug\ice cream.csproj.AssemblyReference.cache
+C:\csharp\ice cream\ice cream\obj\Debug\ice_cream.Form1.resources
+C:\csharp\ice cream\ice cream\obj\Debug\ice_cream.Properties.Resources.resources
+C:\csharp\ice cream\ice cream\obj\Debug\ice cream.csproj.GenerateResource.cache
+C:\csharp\ice cream\ice cream\obj\Debug\ice cream.csproj.CoreCompileInputs.cache
+C:\csharp\ice cream\ice cream\obj\Debug\ice cream.exe
+C:\csharp\ice cream\ice cream\obj\Debug\ice cream.pdb
+C:\csharp\ice cream\ice cream\obj\Debug\ice_cream.Form2.resources
+C:\csharp\ice cream\ice cream\obj\Debug\ice_cream.Form3.resources
+C:\csharp\ice cream\ice cream\obj\Debug\ice_cream.Form4.resources
+C:\Users\User\Desktop\ice cream new\ice cream\bin\Debug\icecream.mdf
+C:\Users\User\Desktop\ice cream new\ice cream\bin\Debug\icecream_log.ldf
+C:\Users\User\Desktop\ice cream new\ice cream\bin\Debug\ice cream.exe.config
+C:\Users\User\Desktop\ice cream new\ice cream\bin\Debug\ice cream.exe
+C:\Users\User\Desktop\ice cream new\ice cream\bin\Debug\ice cream.pdb
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice cream.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice cream.csproj.SuggestedBindingRedirects.cache
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice_cream.Form1.resources
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice_cream.Form2.resources
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice_cream.Form3.resources
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice_cream.Form4.resources
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice_cream.Properties.Resources.resources
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice cream.csproj.GenerateResource.cache
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice cream.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice cream.exe
+C:\Users\User\Desktop\ice cream new\ice cream\obj\Debug\ice cream.pdb
